@@ -2,6 +2,146 @@
 
 **Main source:** [handout-09-transformers.pdf](<../../Lecture%20Slides/handout-09-transformers.pdf>)
 
+## Questions
+
+### Question 1
+
+Compared to Dense layer models, we expect the attention model to the greatest advantage when: (select best answer)
+
+- A. the input sequence is short
+- B. the input sequence is long
+- C. the number of channels is small
+- D. the number of channels is large
+
+### Question 2
+
+Like RNNs, a Transformer network does process a sequence one word at a time but at a lower parameters count.
+
+- A. True
+- B. False
+
+### Question 3
+
+The core component of Transformers is ... (choose one)
+
+- A. Attention Mechanism
+- B. Convolutions Layers
+- C. Dense Layers
+- D. Gated Units
+
+### Question 4
+
+What is the role of the scaled dot-product attention mechanism in transformers?
+
+- A. To learn an embedding for each word in the sequence.
+- B. To compute a similarity score between different parts of the sequence.
+- C. To activate relevant neurons based on the input.
+- D. To reduce the dimensionality of the input sequence.
+
+### Question 5
+
+What is the primary purpose of positional encoding in Transformer models?
+
+- A. To provide information about the relative or absolute position of tokens in a sequence.
+- B. To learn the semantic meaning of words in a sequence.
+- C. To reduce the dimensionality of the input sequence.
+- D. To add noise to the input data to improve model generalization.
+
+### Question 6
+
+How does positional encoding help Transformer models handle long-range dependencies?
+
+- A. By limiting the attention span of the model to nearby tokens.
+- B. By using a hierarchical attention mechanism.
+- C. By providing explicit information about the distance between tokens.
+- D. By increasing the number of layers in the Transformer model.
+
+Select up to 4 options.
+
+### Question 7
+
+Compared to RNNs, transformers offer what key advantage?
+
+- A. Require less training data to achieve good performance.
+- B. Can efficiently capture long-range dependencies in sequences.
+- C. Are simpler to implement and train.
+- D. Specifically designed for image processing tasks.
+
+Select up to 4 options.
+
+### Question 8
+
+What is the primary difference between an encoder and a decoder in a transformer-based model like a machine translation system?
+
+- A. The encoder uses self-attention only, while the decoder uses masked self-attention.
+- B. The encoder has a higher number of layers compared to the decoder.
+- C. The encoder uses convolutional layers, while the decoder uses fully connected layers.
+- D. The encoder processes the input sequence, while the decoder generates the output sequence.
+
+### Question 9
+
+What is a model head? (choose one)
+
+- A. A component of the base Transformer network that redirects tensors to their correct layers.
+- B. A component of the base Transformer network that encodes the position of an element in the sequence.
+- C. Also known as the self-attention mechanism, it adapts the representation of a token according to the other tokens of the sequence
+- D. A component, usually made up of one or a few layers, to convert the transformer predictions to a task-specific output.
+
+### Question 10
+
+The concept of Self-Attention, when applied to NLP, is that
+
+- A. Given a word, its neighbours are used to compute its context by selecting the lowest of those word values
+- B. Given a word, its neighbours are used to compute its context by summing up the word values w.r.t to the Attention related to that given neighbouring word.
+- C. Given a word, its neighbours are used to compute its context by selecting the highest of those word values to map the Attention related to that given word.
+- D. Given a word, its neighbours are used to compute its context by selecting the neighbouring word value with maximum Attention related to that given neighbouring word.
+
+### Question 11
+
+In the following call \(\mathrm{Attention}\left( {\bf W}^Q_i {\bf X} , {\bf W}^K_i {\bf X}, {\bf W}^V_i {\bf X} \right)\), \(i\) refers to the \(ith\) word in a sentence.
+
+- A. True
+- B. False
+
+### Question 12
+
+Why is positional encoder important in machine translation? (select all suitable answers)
+
+- A. Position of words are essential in a sentence dependency graph.
+- B. It helps locate every word in a sentence.
+- C. It is an essential element of ResNet.
+- D. It provides additional information to the features.
+
+Select up to 4 options.
+
+### Question 13
+
+Which of the following sentences are good criteria for a positional encoder? (select all suitable answers)
+
+- A. Each position yields a unique vector.
+- B. Scalar product between vectors yield a similarity measure.
+- C. Distances between vectors yield a similarity measure.
+
+Select up to 3 options.
+
+### Question 14
+
+What year was Attention is All You Need published?
+
+- A. 2008
+- B. 2014
+- C. 2015
+- D. 2017
+
+### Question 15
+
+What year was Transformers: Revenge of the Fallen released?
+
+- A. 2007
+- B. 2008
+- C. 2009
+- D. 2010
+
 ## Answer summary
 
 | Q | Answer |

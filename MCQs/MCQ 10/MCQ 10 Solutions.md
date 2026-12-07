@@ -2,6 +2,136 @@
 
 **Main source:** [handout-10-generative-models.pdf](<../../Lecture%20Slides/handout-10-generative-models.pdf>)
 
+## Questions
+
+### Question 1
+
+In GANs, the nature of the input noise does matter if we want to ensure that the generated samples follow the target dataset distribution.
+
+- A. True
+- B. False
+
+### Question 2
+
+What are the two main components of a Generative Adversarial Network (GAN)?
+
+- A. A generator and a discriminator.
+- B. An encoder and a decoder.
+- C. A classifier and a regressor.
+- D. A convolutional neural network and a recurrent neural network.
+
+### Question 3
+
+How does the adversarial training process in GANs work?
+
+- A. The generator and discriminator are trained in a competitive process, with each network improving the other's performance.
+- B. The generator and discriminator are trained sequentially, with the generator trained first and then the discriminator.
+- C. The generator and discriminator are trained independently of each other.
+- D. The generator and discriminator are trained using a supervised learning approach.
+
+### Question 4
+
+What are some common challenges in training GANs?
+
+- A. Mode collapse, where the generator produces only a limited variety of samples.
+- B. Vanishing gradients, where the gradients become too small to effectively update the model's parameters.
+- C. Overfitting, where the model becomes too specialized to the training data.
+- D. Underfitting, where the model fails to capture the underlying patterns in the data.
+
+Select up to 4 options.
+
+### Question 5
+
+What are the two key components of an autoencoder? (choose one)
+
+- A. An encoder and a decoder.
+- B. An input layer and an output layer.
+- C. A hidden layer and an output layer.
+- D. A loss function and an optimizer.
+
+### Question 6
+
+What is the primary objective of training an autoencoder? (choose one)
+
+- A. To minimize the reconstruction error between the input and the reconstructed output.
+- B. To maximize the information content in the latent representation.
+- C. To classify input data into different categories.
+- D. To generate new data similar to the training data.
+
+### Question 7
+
+What is the role of the latent space in an autoencoder? (choose one)
+
+- A. It is a high-dimensional space where the input data is represented.
+- B. It is a low-dimensional space where the input data is compressed.
+- C. It is a space where the input data is classified.
+- D. It is a space where new data is generated.
+
+### Question 8
+
+What is the key potential issue of a poorly trained autoencoder in terms of latent space coverage? (choose one)
+
+- A. The latent space may be too sensitive to noise in the input data.
+- B. The latent space may not be well-explored, leading to limited diversity in generated samples.
+- C. The latent space may be too large, making it difficult to train the model efficiently.
+- D. The latent space may be too small, limiting the model's ability to capture complex data patterns.
+
+### Question 9
+
+How can regularizing the latent space help improve the performance of an autoencoder? (choose one)
+
+- A. By encouraging the latent codes to be distributed more uniformly, preventing the model from focusing on specific regions of the space.
+- B. By increasing the dimensionality of the latent space, allowing the model to capture more complex patterns.
+- C. By adding noise to the input data, improving the model's robustness to variations.
+- D. By using a more complex architecture for the encoder and decoder networks.
+
+### Question 10
+
+What is the role of the KL divergence loss in VAEs? (choose one)
+
+- A. It penalizes the difference between the learned latent code distribution and a prior distribution, typically a standard normal distribution.
+- B. It measures the reconstruction error between the input and the reconstructed output.
+- C. It encourages the latent codes to be as diverse as possible.
+- D. It prevents the model from overfitting to the training data.
+
+### Question 11
+
+How can VAEs be used for generating new data? (select all suitable answers)
+
+- A. By sampling latent codes from the learned distribution and decoding them into new data samples.
+- B. By adding noise to the latent codes of existing data points.
+- C. By training a separate generative model on the latent codes.
+- D. By interpolating between existing data points in the latent space.
+
+Select up to 4 options.
+
+### Question 12
+
+What is the fundamental principle behind autoregressive models? (choose one)
+
+- A. Predicting future values of a time series based on past values.
+- B. Modeling the joint probability distribution of all variables in a dataset.
+- C. Clustering data points into groups with similar characteristics.
+- D. Reducing the dimensionality of high-dimensional data.
+
+### Question 13
+
+What is the order of an autoregressive model, and why is it important? (choose one)
+
+- A. The number of hidden layers in the model's neural network architecture.
+- B. The number of data points required to train the model.
+- C. The number of future values the model can predict.
+- D. The number of past values used to predict the current value, determining the complexity of the model.
+
+### Question 14
+
+How are autoregressive models commonly used in natural language processing? (choose one)
+
+- A. To classify text documents into different categories.
+- B. To extract semantic information from text.
+- C. To predict the next word in a sequence given the previous words.
+- D. To generate images from text descriptions.
+
 ## Answer summary
 
 | Q | Answer |

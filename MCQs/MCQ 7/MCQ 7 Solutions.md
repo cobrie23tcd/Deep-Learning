@@ -4,6 +4,132 @@
 
 > Page references are PDF page numbers.
 
+## Questions
+
+### Question 1
+
+Why is data augmentation important for machine learning? (select all statements that are true)
+
+- A. It can improve the generalisation performance of models
+- B. It can reduce the computational cost of training
+- C. It can simplify the model architecture
+- D. It can reduce the need for feature engineering
+
+Select up to 4 options.
+
+### Question 2
+
+What are some common data augmentation techniques for image data?
+
+- A. Flipping, rotation, and cropping
+- B. Adding noise and blurring
+- C. Colour jittering and contrast adjustment
+
+Select up to 3 options.
+
+### Question 3
+
+What are some common techniques used to improve the performance of convolutional neural networks?
+
+- A. Deeper networks
+- B. Wider networks
+- C. Residual connections
+- D. Batch normalisation
+
+Select up to 4 options.
+
+### Question 4
+
+Batch Normalisation rescales tensor value entries so as they have zero mean and variance 1 over the training set.
+
+- A. True
+- B. False
+
+### Question 5
+
+Which of the following techniques can help with transfer learning?
+
+- A. using Batch Normalisation layers.
+- B. using residual connections.
+- C. using Inception modules.
+- D. using Adam instead of Stochastic Gradient Descent.
+
+Select up to 4 options.
+
+### Question 6
+
+We want to classify on images whether pedestrians are on roller-blades or not. We want to start from a ResNet-50 network pre-trained on ImageNet. We have access to 250 images of pedestrian on roller-blades. Which of the following strategies is the most appropriate?
+
+- A. fine-tune the entire ResNet network.
+- B. fine-tune part of the ResNet network.
+- C. freeze the ResNet network and train a new dense layer.
+- D. pre-compute the ResNet visual features and use a shallow NN or a SVM with RBF kernel classiffier.
+
+### Question 7
+
+Which answer can describe the following Keras code? (select one answer)
+
+```python
+import torch.nn as nn
+layer = nn.Linear(in_features, 32)
+for param in layer.parameters():
+  param.requires_grad = False
+```
+
+- A. 2D Convolution with fully fine-tuning.
+- B. Frozen Fully Connected layer.
+- C. Frozen 2D Convolution layer.
+- D. Code is not valid.
+
+### Question 8
+
+In which of the following architectures, does weight sharing occur? (multiple choices possible)
+
+- A. Convolutional Neural Network
+- B. Fully Connected Neural Network
+- C. ResNet
+- D. VGG
+- E. GoogLeNet
+
+Select up to 5 options.
+
+### Question 9
+
+We want to automatically analyse the customers' product reviews on online shop and predict, based on the text alone, their rating (out of 5 stars). Which of the following statements are true. (multiple possible choices)
+
+- A. The architecture could use some ResNet modules.
+- B. We could use the cross-entropy loss.
+- C. We could use the L1 loss.
+
+Select up to 3 options.
+
+### Question 10
+
+What is the primary goal of He's initialisation?
+
+- A. To initialise the weights of a neural network to small random values.
+- B. To initialise the weights of a neural network to large random values.
+- C. To initialise the weights of a neural network in a way that speeds up convergence.
+- D. To initialise the weights of a neural network in a way that prevents vanishing or exploding gradients.
+
+### Question 11
+
+Which of the following activation functions would benefit the most from He's initialisation?
+
+- A. Sigmoid
+- B. Tanh
+- C. ReLu
+- D. Leaky ReLU
+
+### Question 12
+
+What is cosine annealing?
+
+- A. A technique for optimising hyperparameters.
+- B. A learning rate scheduling strategy.
+- C. A regularisation technique.
+- D. A data augmentation technique.
+
 ## Answer summary
 
 | Q | Answer |
