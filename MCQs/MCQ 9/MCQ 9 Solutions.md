@@ -99,14 +99,16 @@ The concept of Self-Attention, when applied to NLP, is that
 ### Question 11
 
 In the following call,
-\[
+
+$$
 \operatorname{Attention}\left(
   \mathbf{W}^{Q}_{i}\mathbf{X},
   \mathbf{W}^{K}_{i}\mathbf{X},
   \mathbf{W}^{V}_{i}\mathbf{X}
-\right),
-\]
-the index \(i\) refers to the \(i\)-th word in a sentence.
+\right)
+$$
+
+the index $i$ refers to the $i$-th word in a sentence.
 
 - A. True
 - B. False
@@ -259,7 +261,7 @@ Lecture source: pp. 14-17.
 
 **Final answer: B (False)**
 
-The subscript \(i\) denotes an attention head, not the \(i\)-th word. The matrix \(\mathbf{X}\) contains the sequence representations, and each head applies its own projection matrices \(\mathbf{W}^{Q}_{i}\), \(\mathbf{W}^{K}_{i}\), and \(\mathbf{W}^{V}_{i}\).
+The subscript $i$ denotes an attention head, not the $i$-th word. The matrix $\mathbf{X}$ contains the sequence representations, and each head applies its own projection matrices $\mathbf{W}^{Q}_{i}$, $\mathbf{W}^{K}_{i}$, and $\mathbf{W}^{V}_{i}$.
 
 Lecture source: p. 24.
 
