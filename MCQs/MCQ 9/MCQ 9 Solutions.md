@@ -202,12 +202,15 @@ Lecture source: p. 2.
 
 Scaled dot-product attention produces similarity scores between queries and keys, normalises them with softmax, and combines value vectors.
 
-For each query \(q_j\),
-\[
-s_{j,i}=\frac{q_j^\top k_i}{\sqrt{d_k}},\qquad
-a_j=\operatorname{softmax}(s_j),\qquad
+For each query $q_j$,
+
+$$
+s_{j,i}=\frac{q_j^\top k_i}{\sqrt{d_k}},
+\quad
+a_j=\mathrm{softmax}(s_j),
+\quad
 o_j=\sum_i a_{j,i}v_i.
-\]
+$$
 
 Lecture source: pp. 14-17.
 
@@ -261,7 +264,15 @@ Lecture source: pp. 14-17.
 
 **Final answer: B (False)**
 
-The subscript $i$ denotes an attention head, not the $i$-th word. The matrix $\mathbf{X}$ contains the sequence representations, and each head applies its own projection matrices $\mathbf{W}^{Q}_{i}$, $\mathbf{W}^{K}_{i}$, and $\mathbf{W}^{V}_{i}$.
+The subscript $i$ denotes an attention head, not the $i$-th word. The matrix $\mathbf{X}$ contains all sequence representations. Head $i$ applies its own projection matrices:
+
+$$
+\left(
+  \mathbf{W}^{Q}_{i}\mathbf{X},
+  \mathbf{W}^{K}_{i}\mathbf{X},
+  \mathbf{W}^{V}_{i}\mathbf{X}
+\right)
+$$
 
 Lecture source: p. 24.
 
