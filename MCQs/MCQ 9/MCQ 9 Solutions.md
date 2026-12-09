@@ -101,7 +101,7 @@ The concept of Self-Attention, when applied to NLP, is that
 In the following call,
 
 $$
-\operatorname{Attention}\left(
+\mathrm{Attention}\left(
   \mathbf{W}^{Q}_{i}\mathbf{X},
   \mathbf{W}^{K}_{i}\mathbf{X},
   \mathbf{W}^{V}_{i}\mathbf{X}
