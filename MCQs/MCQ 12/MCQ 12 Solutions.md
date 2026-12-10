@@ -42,19 +42,19 @@ According to 2025 CSO figures for Ireland, approximately what share of Ireland's
 
 ### Question 5
 
-In 2025, data centres in Ireland consumed \(7.66\text{ TWh}\) of metered electricity over the year (\(8{,}760\) hours). What average continuous power load does this correspond to? (choose one)
+In 2025, data centres in Ireland consumed 7.66 TWh of metered electricity over the year (8,760 hours). What average continuous power load does this correspond to? (choose one)
 
-- A. About \(8.75\text{ MW}\)
-- B. About \(87.5\text{ MW}\)
-- C. About \(875\text{ MW}\)
-- D. About \(8.75\text{ GW}\)
+- A. About 8.75 MW
+- B. About 87.5 MW
+- C. About 875 MW
+- D. About 8.75 GW
 
 ### Question 6
 
 Which of the following statements about Ireland's electricity grid, real-time power constraints, and the CRU's 2025 data-centre connection policy are true? (select all that apply)
 
-- A. Matching annual energy totals (TWh) with renewables is not sufficient on its own; the grid must balance real-time power (MW) second by second to maintain a stable \(50\text{ Hz}\) frequency.
-- B. Sudden disconnection of large data-centre loads during a transient grid fault (such as the \(387\text{ MW}\) drop reported on 8 May 2025) creates a system-wide stability risk.
+- A. Matching annual energy totals (TWh) with renewables is not sufficient on its own; the grid must balance real-time power (MW) second by second to maintain a stable 50 Hz frequency.
+- B. Sudden disconnection of large data-centre loads during a transient grid fault (such as the 387 MW drop reported on 8 May 2025) creates a system-wide stability risk.
 - C. Under the CRU's 2025 connection policy, new data centres must bring 100% matching dispatchable generation or battery storage for their requested maximum import capacity and source at least 80% of annual demand from new, unsubsidised Irish renewables.
 - D. Because wind provides around 40% of domestic electricity output, Ireland no longer requires natural gas or electricity imports to balance its grid.
 
@@ -62,11 +62,11 @@ Select up to 4 options.
 
 ### Question 7
 
-Why is the argument that "data centres account for only ~1% of global \(\text{CO}_2\) emissions" misleading from a climate and decarbonisation perspective? (choose one)
+Why is the argument that "data centres account for only ~1% of global CO₂ emissions" misleading from a climate and decarbonisation perspective? (choose one)
 
 - A. Unlike EVs and heat pumps — which displace fossil fuels — data centres add purely additional 24/7 electricity load, crowding out clean electricity needed to decarbonise transport and heating (and the 1% figure also omits embodied carbon).
-- B. Because data centres actually account for more than 25% of global \(\text{CO}_2\) emissions today.
-- C. Because global aviation emits less \(\text{CO}_2\) than data centres.
+- B. Because data centres actually account for more than 25% of global CO₂ emissions today.
+- C. Because global aviation emits less CO₂ than data centres.
 - D. Because data centres only consume electricity during off-peak night-time hours when wind energy would otherwise be wasted.
 
 ### Question 8
@@ -78,7 +78,7 @@ On relatively clean electricity grids, embodied carbon (Scope 3 emissions from h
 
 ### Question 9
 
-Which metal dominates the functional power, cooling, and IT core of an AI data centre (requiring roughly 30--40 tonnes per MW), and why does it represent a major physical bottleneck? (choose one)
+Which metal dominates the functional power, cooling, and IT core of an AI data centre (requiring roughly 30–40 tonnes per MW), and why does it represent a major physical bottleneck? (choose one)
 
 - A. Copper: global ore grades have fallen to ~0.5% Cu (~200 tonnes of rock per tonne of copper), increasing mining energy nonlinearly, and new mines take ~17 years from discovery to output.
 - B. Aluminium: global bauxite reserves are expected to be completely exhausted within 5 years.
@@ -89,8 +89,8 @@ Which metal dominates the functional power, cooling, and IT core of an AI data c
 
 Which of the following are single-point or highly concentrated mineral supply-chain bottlenecks for AI semiconductor manufacturing? (select all that apply)
 
-- A. Ultra-pure quartz (\(\ge 99.999\%\)) for silicon wafer crucibles, where Spruce Pine, North Carolina supplies 70--90% of global semiconductor-grade output.
-- B. Refining of critical minor metals such as gallium and germanium (needed for optical interconnects and power electronics), where China controls over 50--60% of global refining.
+- A. Ultra-pure quartz (≥99.999%) for silicon wafer crucibles, where Spruce Pine, North Carolina supplies 70-90% of global semiconductor-grade output.
+- B. Refining of critical minor metals such as gallium and germanium (needed for optical interconnects and power electronics), where China controls over 50–60% of global refining.
 - C. Concrete aggregates for the building shell, which can only be quarried in a single country.
 - D. Liquid nitrogen, which is only available as a by-product of copper mining.
 
@@ -100,7 +100,7 @@ Select up to 4 options.
 
 Why does switching a data centre to closed-loop liquid cooling (using dry coolers) fail to eliminate its total water footprint? (choose one)
 
-- A. It reduces on-site evaporation (~25% direct water), but increases electricity use and still leaves ~70--75% indirect water consumed by power plants and semiconductor fabs.
+- A. It reduces on-site evaporation (~25% direct water), but increases electricity use and still leaves ~70–75% indirect water consumed by power plants and semiconductor fabs.
 - B. Closed-loop liquid coolers still evaporate the exact same volume of freshwater on site as open cooling towers.
 - C. Closed-loop liquid cooling can only operate in arid desert climates.
 - D. Data centres use freshwater primarily to wash silicon chips after deployment rather than for cooling.
@@ -109,25 +109,25 @@ Why does switching a data centre to closed-loop liquid cooling (using dry cooler
 
 Why is AI compute hardware described as a "short-lived consumable" compared to traditional infrastructure such as railways, bridges, or power plants? (choose one)
 
-- A. Practical GPU lifespans are only 3--5 years (due to 24/7 wear and rapid generational J/token gains), meaning over half of a 1 GW campus's capital cost must be repeatedly repurchased, re-paying both CapEx and embodied carbon.
+- A. Practical GPU lifespans are only 3–5 years (due to 24/7 wear and rapid generational J/token gains), meaning over half of a 1 GW campus's capital cost must be repeatedly repurchased, re-paying both CapEx and embodied carbon.
 - B. GPUs physically melt after 6 months of training and must be replaced twice a year.
-- C. The concrete building shell of a data centre degrades after 3--5 years and must be demolished.
+- C. The concrete building shell of a data centre degrades after 3–5 years and must be demolished.
 - D. Electricity tariffs expire every 3 years, forcing operators to abandon their campuses.
 
 ### Question 13
 
 What is the core "time-scale mismatch" that underpins the physical limits of AI growth? (choose one)
 
-- A. Software iterations (months) and GPU replacement cycles (3--5 years) run far faster than the physical buildout of power grids (5--10 years), nuclear/SMR capacity (10--15 years), and copper mines (10--18 years).
-- B. GPU manufacturing takes 15--20 years per generation, whereas power grids can be upgraded in a few months.
+- A. Software iterations (months) and GPU replacement cycles (3–5 years) run far faster than the physical buildout of power grids (5–10 years), nuclear/SMR capacity (10–15 years), and copper mines (10–18 years).
+- B. GPU manufacturing takes 15–20 years per generation, whereas power grids can be upgraded in a few months.
 - C. AI models take decades to train, whereas new copper mines can be opened within a single year.
-- D. Data-centre buildings last 5 years, whereas GPUs last 30--50 years.
+- D. Data-centre buildings last 5 years, whereas GPUs last 30–50 years.
 
 ### Question 14
 
 Which of the following statements accurately reflect the chapter's analysis of common "won't innovation solve this?" objections? (select all that apply)
 
-- A. Nuclear power and small modular reactors (SMRs) provide firm low-carbon power over the long term, but take 10--15+ years to permit and deploy — far slower than current AI growth.
+- A. Nuclear power and small modular reactors (SMRs) provide firm low-carbon power over the long term, but take 10–15+ years to permit and deploy — far slower than current AI growth.
 - B. Smaller, distilled models and algorithmic improvements lower energy per query, but historically trigger Jevons' paradox by unlocking far more always-on and agentic workloads.
 - C. Continued improvements in GPU joules-per-token efficiency guarantee that global data-centre electricity consumption will decline before 2030.
 - D. The exponential growth typical of the tech industry is colliding with the hard, linear pace of physical infrastructure buildout.
@@ -189,10 +189,10 @@ Lecture source: pp. 13-14.
 
 **Final answer: C**
 
-\[
-P=\frac{7.66\times10^6\ \mathrm{kWh}}{8760\ \mathrm{h}}
-\approx875000\ \mathrm{kW}=875\ \mathrm{MW}.
-\]
+$$
+P=\frac{7.66\times10^9\ \mathrm{kWh}}{8760\ \mathrm{h}}
+\approx875000\ \mathrm{kW}=875\ \mathrm{MW}
+$$
 
 Lecture source: p. 15.
 
